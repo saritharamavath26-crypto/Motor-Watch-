@@ -1,3 +1,4 @@
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/saritharamavath26-crypto/Motor-Watch-/blob/main/MotorWatch.ipynb)
 # MotorWatch — Motor Vibration Anomaly Detection with DSP
 
 A reproducible, **software-only** exploration of signal-based condition monitoring for rotating machinery, built with Python. This repository demonstrates simulated vibration generation, time- and frequency-domain feature extraction, interpretable anomaly detection, and held-out simulation benchmarking.
