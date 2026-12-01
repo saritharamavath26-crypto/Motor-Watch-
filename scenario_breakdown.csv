@@ -1,4 +1,0 @@
-scenario,windows,injected_fault_windows,flagged_windows,correct_windows
-healthy,360,0,1,359
-impulsive,360,180,180,360
-unbalance,360,180,181,359
